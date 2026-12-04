@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <link rel="stylesheet" href="style.css" />
+    <title>SPIDER GAMER</title>
+  </head>
+  <body>
+    <ul id="navbar">
+      <li><a class="active" href="index.html">Home</a></li>
+      <li><a href="fortnite.html">fortnite</a></li>
+      <li><a href="SPIDER-GAMER.html">SPIDER-GAMER</a></li>
+      <li><a href="game.html">Game</a></li>
+    </ul>
+
+    <h1>
+      <!doctype html>
+      <html lang="ar" dir="rtl">
+        <head>
+          <meta charset="UTF-8" />
+          <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1.0"
+          />
+          <title>SPIDER GAMER</title>
+
+          <style>
+            * {
+              box-sizing: border-box;
+            }
+
+            body {
+              margin: 0;
+              font-family: Arial, sans-serif;
+              background: #10101c;
+              color: white;
+              text-align: center;
+            }
+
+            header {
+              background: linear-gradient(135deg, #7900ff, #ff174f);
+              padding: 45px 15px;
+            }
+
+            header h1 {
+              font-size: 42px;
+              text-shadow: 2px 2px 8px black;
+            }
+
+            header p {
+              font-size: 19px;
+            }
+
+            .lang-btn {
+              background: white;
+              color: #7900ff;
+              border: none;
+              padding: 12px 25px;
+              border-radius: 10px;
+              font-weight: bold;
+              cursor: pointer;
+              font-size: 16px;
+            }
+
+            .container {
+              max-width: 850px;
+              margin: auto;
+              padding: 20px;
+            }
+
+            .card {
+              background: #202033;
+              padding: 25px;
+              margin: 25px 0;
+              border-radius: 15px;
+              box-shadow: 0 5px 20px #0005;
+            }
+
+            h2 {
+              color: #d45cff;
+            }
+
+            p {
+              line-height: 1.9;
+              font-size: 17px;
+            }
+
+            .games {
+              display: flex;
+              flex-wrap: wrap;
+              justify-content: center;
+              gap: 15px;
+            }
+
+            .game {
+              background: #343450;
+              padding: 15px 25px;
+              border-radius: 12px;
+            }
+
+            a {
+              display: inline-block;
+              background: #ff174f;
+              color: white;
+              padding: 13px 25px;
+              border-radius: 10px;
+              text-decoration: none;
+              margin-top: 15px;
+            }
+
+            footer {
+              background: #080812;
+              padding: 20px;
+              color: #aaa;
+            }
+          </style>
+        </head>
+
+        <body>
+          <header>
+            <h1>🕷️ SPIDER GAMER</h1>
+            <p>
+              عالم الألعاب والتحديات والمغامرات!
+              <br />
+              The World of Gaming, Challenges & Adventures!
+            </p>
+
+            <button class="lang-btn" onclick="changeLanguage()">
+              English / العربية
+            </button>
+          </header>
+
+          <div class="container">
+            <div class="card">
+              <h2 data-ar="من هو SPIDER GAMER؟" data-en="Who is SPIDER GAMER?">
+                من هو SPIDER GAMER؟
+              </h2>
+
+              <p
+                data-ar="SPIDER GAMER هو صانع محتوى على يوتيوب، يقدم فيديوهات الألعاب والتحديات والمغامرات بطريقة ممتعة."
+                data-en="SPIDER GAMER is a YouTube content creator who shares gaming videos, challenges and entertaining adventures."
+              >
+                SPIDER GAMER هو صانع محتوى على يوتيوب، يقدم فيديوهات الألعاب
+                والتحديات والمغامرات بطريقة ممتعة.
+              </p>
+            </div>
+
+            <div class="card">
+              <h2 data-ar="🎮 الألعاب التي يقدمها" data-en="🎮 Games He Plays">
+                🎮 الألعاب التي يقدمها
+              </h2>
+
+              <div class="games">
+                <div class="game">🔥 Fortnite</div>
+                <div class="game">🎯 PUBG Mobile</div>
+                <div class="game">🧱 Roblox</div>
+              </div>
+            </div>
+
+            <div class="card">
+              <h2 data-ar="⭐ محتواه" data-en="⭐ His Content">⭐ محتواه</h2>
+
+              <p
+                data-ar="يقدم تحديات وتجارب داخل الألعاب ومغامرات ومقاطع ترفيهية مع أصدقائه."
+                data-en="He creates gaming challenges, exciting adventures and entertaining videos with his friends."
+              >
+                يقدم تحديات وتجارب داخل الألعاب ومغامرات ومقاطع ترفيهية مع
+                أصدقائه.
+              </p>
+            </div>
+
+            <div class="card">
+              <h2 data-ar="📺 قناة اليوتيوب" data-en="📺 YouTube Channel">
+                📺 قناة اليوتيوب
+              </h2>
+
+              <p
+                data-ar="شاهد فيديوهاته واشترك في قناته!"
+                data-en="Watch his videos and subscribe to his channel!"
+              >
+                شاهد فيديوهاته واشترك في قناته!
+              </p>
+
+              <a href="https://www.youtube.com/@SPIDERGAMER" target="_blank">
+                SPIDER GAMER 🚀
+              </a>
+            </div>
+          </div>
+
+          <footer>
+            <p>🕷️ SPIDER GAMER FAN PAGE</p>
+            <p>Made with ❤️ | صُنع بكل حب</p>
+          </footer>
+
+          <script>
+            let currentLanguage = "ar";
+
+            function changeLanguage() {
+              const elements = document.querySelectorAll("[data-ar]");
+
+              if (currentLanguage === "ar") {
+                currentLanguage = "en";
+                document.documentElement.lang = "en";
+                document.documentElement.dir = "ltr";
+              } else {
+                currentLanguage = "ar";
+                document.documentElement.lang = "ar";
+                document.documentElement.dir = "rtl";
+              }
+
+              elements.forEach((element) => {
+                element.textContent = element.dataset[currentLanguage];
+              });
+            }
+          </script>
+        </body>
+      </html>
+    </h1>
+  </body>
+</html>
